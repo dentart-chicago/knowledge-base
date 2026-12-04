@@ -7,14 +7,36 @@
     "light": "#3B9CD9",
     "dark": "#0B6BB3"
   },
+  "favicon": "/favicon.svg",
   "navigation": {
     "groups": [
       {
-        "group": "Home",
+        "group": "Dental Implants",
         "pages": [
-          "index"
+          "post-operative-care-for-implants"
+        ]
+      },
+      {
+        "group": "Oral Surgery & Root Canals",
+        "pages": [
+          "periodontist-certification"
+        ]
+      },
+      {
+        "group": "More Topics",
+        "pages": [
+          "bone-resorption-jaw"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       }
     ]
+  },
+  "footer": {
+    "socials": {}
   }
 }
