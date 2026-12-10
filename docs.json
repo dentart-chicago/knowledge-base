@@ -11,10 +11,19 @@
   "navigation": {
     "groups": [
       {
+        "group": "Restorative Dentistry",
+        "pages": [
+          "ceramic-implant"
+        ]
+      },
+      {
         "group": "Dental Implants",
         "pages": [
           "all-on-4-dental-implants",
+          "screw-retained-implant",
           "3d-imaging-for-implants",
+          "peri-implantitis",
+          "sinus-lift-for-implants",
           "ridge-augmentation-for-implants",
           "post-operative-care-for-implants",
           "sinus-lift-for-dental-implants"
@@ -29,6 +38,7 @@
       {
         "group": "More Topics",
         "pages": [
+          "missing-teeth",
           "bone-resorption-jaw"
         ]
       },
