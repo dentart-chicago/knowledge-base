@@ -36,14 +36,21 @@
       {
         "group": "Oral Surgery & Root Canals",
         "pages": [
+          "infection-control-for-implants",
           "periodontist-certification"
         ]
       },
       {
         "group": "More Topics",
         "pages": [
+          "osseodensification",
+          "healing-abutment",
           "missing-teeth",
-          "bone-resorption-jaw"
+          "tooth-loss",
+          "edentulism",
+          "bone-resorption-jaw",
+          "load-bearing-conditions",
+          "service-area"
         ]
       },
       {
