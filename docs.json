@@ -21,11 +21,14 @@
         "group": "Dental Implants",
         "pages": [
           "all-on-4-dental-implants",
+          "same-day-dental-implants",
           "screw-retained-implant",
+          "cement-retained-implant",
           "3d-imaging-for-implants",
           "nobel-biocare-dental-implants",
           "iti-dental-implant-system",
           "peri-implantitis",
+          "bone-grafting-for-dental-implants",
           "sinus-lift-for-implants",
           "ridge-augmentation-for-implants",
           "post-operative-care-for-implants",
@@ -41,10 +44,18 @@
         ]
       },
       {
+        "group": "Dental Technology",
+        "pages": [
+          "dental-implant-treatment-planning"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
+          "abutment-placement",
           "osseodensification",
           "healing-abutment",
+          "surgical-stent",
           "missing-teeth",
           "tooth-loss",
           "edentulism",
