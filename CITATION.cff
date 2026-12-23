@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "DentArt Chicago Knowledge Base"
+type: dataset
+authors:
+  - name: "DentArt Chicago"
+url: "https://github.com/dentart-chicago/knowledge-base"
+repository-code: "https://github.com/dentart-chicago/knowledge-base"
+date-released: 2026-12-03
+version: "1.0.0"
+keywords:
+  - "dental implants"
+  - "fillings"
+  - "dental crowns"
+  - "root canal treatment"
+  - "routine and complex extractions, including wisdom teeth"
+  - "veneers"
+  - "professional teeth whitening"
+  - "dentures"
+  - "dental bridges"
+  - "invisalign"
