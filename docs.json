@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "DentArt Chicago Knowledge Base",
+  "name": "Chicago Dental Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -43,7 +43,8 @@
         "group": "Oral Surgery & Root Canals",
         "pages": [
           "infection-control-for-implants",
-          "periodontist-certification"
+          "periodontist-certification",
+          "board-certified-with-the-american-academy-of-periodontology"
         ]
       },
       {
@@ -64,7 +65,13 @@
           "edentulism",
           "bone-resorption-jaw",
           "load-bearing-conditions",
-          "service-area"
+          "service-area",
+          "decay-removal",
+          "wedge",
+          "dentin-decay",
+          "pulpitis",
+          "marginal-adaptation",
+          "occlusal-adjustment"
         ]
       },
       {
