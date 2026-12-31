@@ -16,7 +16,9 @@
           "full-arch-dental-implants",
           "ceramic-implant",
           "prosthodontist-certification",
-          "fellow-of-the-american-college-of-prosthodontists"
+          "fellow-of-the-american-college-of-prosthodontists",
+          "onlay",
+          "post-filling-sensitivity"
         ]
       },
       {
@@ -68,8 +70,10 @@
           "service-area",
           "decay-removal",
           "wedge",
+          "enamel-decay",
           "dentin-decay",
           "pulpitis",
+          "recurrent-caries",
           "marginal-adaptation",
           "occlusal-adjustment"
         ]
